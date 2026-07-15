@@ -1,0 +1,2 @@
+app_ami_id  = "ami-xxxxxxxxxxxxxxxxx"
+db_password = "changeme-use-secrets-manager-in-real-life"

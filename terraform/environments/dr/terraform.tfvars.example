@@ -1,0 +1,2 @@
+app_ami_id               = "ami-yyyyyyyyyyyyyyyyy"
+primary_db_instance_arn  = "arn:aws:rds:us-east-1:123456789012:db:primary-db"
